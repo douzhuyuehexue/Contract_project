@@ -1,0 +1,47 @@
+/* ========== 全局重置 ========== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#app {
+  height: 100%;
+  width: 100%;
+}
+
+/* ========== Element Plus 表格列可拖拽增强 ========== */
+/* 拓宽列头右边界拖拽判定区 + 双箭头光标 */
+.el-table__header th.el-table__cell {
+  position: relative;
+}
+.el-table__header th.el-table__cell::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 7px;
+  height: 100%;
+  cursor: col-resize;
+  z-index: 1;
+}
+
+/* 强制列最小宽度（拖拽不会突破） */
+.el-table th.el-table__cell,
+.el-table td.el-table__cell {
+  min-width: 150px;
+}
+.el-table th.el-table__cell.is-hidden,
+.el-table td.el-table__cell.is-hidden {
+  min-width: 0;
+}

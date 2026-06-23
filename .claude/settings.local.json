@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx vue-tsc *)",
+      "Bash(npx vite *)",
+      "Bash('C:/Program Files/MySQL/MySQL Server 9.7/bin/mysql' -u root -p214327118@Mmm --default-character-set=utf8mb4 contract_db -e ' *)",
+      "Bash(node -e ' *)",
+      "Bash(npm run *)",
+      "Bash(C:/nginx/nginx.exe -s stop)",
+      "Bash(taskkill /f /im nginx.exe)",
+      "Bash(\"C:/Program Files/MySQL/MySQL Server 9.7/bin/mysql\" -u root -p\"214327118@Mmm\" --default-character-set=utf8mb4 contract_db -e \"ALTER TABLE photos MODIFY target_type ENUM\\('station','room','contract'\\) NOT NULL COMMENT '关联类型';\")",
+      "Bash(\"C:/Program Files/MySQL/MySQL Server 9.7/bin/mysql\" -u root -p\"214327118@Mmm\" --default-character-set=utf8mb4 contract_db -e \"ALTER TABLE contracts MODIFY contact_phone VARCHAR\\(100\\) DEFAULT NULL COMMENT '联系方式';\")",
+      "Bash(\"C:/Program Files/MySQL/MySQL Server 9.7/bin/mysql\" -u root -p\"214327118@Mmm\" --default-character-set=utf8mb4 contract_db -e \"ALTER TABLE contracts ADD UNIQUE INDEX idx_contract_no_unique \\(contract_no\\);\")",
+      "Bash(\"C:/Program Files/MySQL/MySQL Server 9.7/bin/mysql\" -u root -p\"214327118@Mmm\" --default-character-set=utf8mb4 contract_db -e \"TRUNCATE TABLE task_process; SELECT '已清空' AS result;\")",
+      "Bash(\"C:/Program Files/MySQL/MySQL Server 9.7/bin/mysql\" -u root -p\"214327118@Mmm\" --default-character-set=utf8mb4 contract_db -e \"TRUNCATE TABLE task_process;\")",
+      "Bash(\"C:/Program Files/MySQL/MySQL Server 9.7/bin/mysql\" -u root -p\"214327118@Mmm\" --default-character-set=utf8mb4 contract_db -e \"DESCRIBE task_process;\")",
+      "Bash(\"C:/Program Files/MySQL/MySQL Server 9.7/bin/mysql\" -u root -p\"214327118@Mmm\" --default-character-set=utf8mb4 contract_db -e \"SELECT id, progress_status, handler, receiver, opinion, receive_time FROM task_process ORDER BY id;\")",
+      "Bash(curl -s \"http://localhost:3000/api/contracts/links/search?q=test\")",
+      "Bash(\"C:/Program Files/MySQL/MySQL Server 9.7/bin/mysql\" -u root -p\"214327118@Mmm\" --default-character-set=utf8mb4 contract_db -e \"SELECT tp.id, tp.handler, tp.receiver, tp.target_type, tp.target_id, td.id as done_id FROM task_process tp LEFT JOIN task_done td ON td.target_type=tp.target_type AND td.target_id=tp.target_id ORDER BY tp.id DESC LIMIT 10;\")",
+      "Bash(\"C:/Program Files/MySQL/MySQL Server 9.7/bin/mysql\" -u root -p\"214327118@Mmm\" --default-character-set=utf8mb4 contract_db -e \"TRUNCATE TABLE task_process; TRUNCATE TABLE task_done;\")",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ]
+  }
+}
